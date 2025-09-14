@@ -12038,3 +12038,6 @@ Note: Hit end of (available) data during resync.
 2025-08-21T16:56:53 config: inotify: auto_update was disabled. enable during compilation phase
 2025-08-21T16:56:53 config: option "auto_resample" on line 32 was not recognized
 2025-08-21T16:56:53 config: option "use_mmap" on line 33 was not recognized
+2025-09-08T14:44:48 config: inotify: auto_update was disabled. enable during compilation phase
+2025-09-08T14:44:48 config: option "auto_resample" on line 32 was not recognized
+2025-09-08T14:44:48 config: option "use_mmap" on line 33 was not recognized

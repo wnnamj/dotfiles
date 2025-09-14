@@ -10,3 +10,6 @@ Thumbs.db
 .Spotlight-V100
 .Trashes
 *.pid
+mpd/mpd.log
+mpd/mpd.pid
+/npm/_cacache
