@@ -13,3 +13,8 @@ Thumbs.db
 mpd/mpd.log
 mpd/mpd.pid
 /npm/_cacache
+/npm/_logs
+*.log
+nvim/lazy-lock.json
+mpd/mpdstate
+npm/_update-notifier-last-checked

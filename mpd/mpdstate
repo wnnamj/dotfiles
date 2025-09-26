@@ -1,9 +1,9 @@
-sw_volume: 100
+sw_volume: 98
 audio_device_state:1:CoreAudio
 audio_device_state:1:my_fifo
 state: pause
-current: 0
-time: 1.07
+current: 31
+time: 124.851
 random: 0
 repeat: 0
 single: 0
@@ -29,4 +29,53 @@ playlist_begin
 13:Smino/She Already Decided (2020)/14 Jamie Boxx (Freestyle).mp3
 14:Smino/She Already Decided (2020)/15 Year of The Goat.mp3
 15:Smino/She Already Decided (2020)/16 Klink Remix w  T-Pain.mp3
+16:Leon Thomas/MUTT (2024)/01 HOW FAST.mp3
+17:Leon Thomas/MUTT (2024)/02 SAFE PLACE.mp3
+18:Leon Thomas/MUTT (2024)/03 DANCING WITH DEMONS.mp3
+19:Leon Thomas/MUTT (2024)/04 VIBES DON'T LIE.mp3
+20:Leon Thomas/MUTT (2024)/05 LUCID DREAMS.mp3
+21:Leon Thomas/MUTT (2024)/06 FEELINGS ON SILENT.mp3
+22:Leon Thomas/MUTT (2024)/07 ANSWER YOUR PHONE.mp3
+23:Leon Thomas/MUTT (2024)/08 YES IT IS.mp3
+24:Leon Thomas/MUTT (2024)/09 FAR FETCHED.mp3
+25:Leon Thomas/MUTT (2024)/10 SOONER OR LATER.mp3
+26:Leon Thomas/MUTT (2024)/11 MUTT.mp3
+27:Leon Thomas/MUTT (2024)/12 I DO.mp3
+28:Leon Thomas/MUTT (2024)/13 I USED TO.mp3
+29:Leon Thomas/MUTT (2024)/14 MUTT (REMIX).mp3
+30:6lack/Since I Have A Lover (2023)/01 cold feet.mp3
+31:6lack/Since I Have A Lover (2023)/02 Inwood Hill Park.mp3
+32:6lack/Since I Have A Lover (2023)/03 Since I Have A Lover.mp3
+33:6lack/Since I Have A Lover (2023)/04 playin house.mp3
+34:6lack/Since I Have A Lover (2023)/05 Fatal Attraction.mp3
+35:6lack/Since I Have A Lover (2023)/06 Spirited Away.mp3
+36:6lack/Since I Have A Lover (2023)/07 chasing feeling.mp3
+37:6lack/Since I Have A Lover (2023)/08 preach.mp3
+38:6lack/Since I Have A Lover (2023)/09 Tit For Tat.mp3
+39:6lack/Since I Have A Lover (2023)/10 Talkback.mp3
+40:6lack/Since I Have A Lover (2023)/11 wunna dem.mp3
+41:6lack/Since I Have A Lover (2023)/12 B4L.mp3
+42:6lack/Since I Have A Lover (2023)/13 Decatur.mp3
+43:6lack/Since I Have A Lover (2023)/14 Talk.mp3
+44:6lack/Since I Have A Lover (2023)/15 Temporary (feat. Don Toliver).mp3
+45:6lack/Since I Have A Lover (2023)/16 Rent Free.mp3
+46:6lack/Since I Have A Lover (2023)/17 Stories In Motion.mp3
+47:6lack/Since I Have A Lover (2023)/18 Testify.mp3
+48:6lack/Since I Have A Lover (2023)/19 NRH.mp3
+49:Anderson .Paak/Malibu (2016)/01 The Bird.mp3
+50:Anderson .Paak/Malibu (2016)/02 Heart Don't Stand a Chance.mp3
+51:Anderson .Paak/Malibu (2016)/03 The Waters (feat. BJ the Chicago Kid).mp3
+52:Anderson .Paak/Malibu (2016)/04 The Season _ Carry Me.mp3
+53:Anderson .Paak/Malibu (2016)/05 Put Me Thru.mp3
+54:Anderson .Paak/Malibu (2016)/06 Am I Wrong (feat. ScHoolboy Q).mp3
+55:Anderson .Paak/Malibu (2016)/07 Without You (feat. Rapsody).mp3
+56:Anderson .Paak/Malibu (2016)/08 Parking Lot.mp3
+57:Anderson .Paak/Malibu (2016)/09 Light Weight (feat. The Free Nationals United Fellowship Choir).mp3
+58:Anderson .Paak/Malibu (2016)/10 Room in Here (feat. The Game).mp3
+59:Anderson .Paak/Malibu (2016)/11 Water Fall (Interluuube).mp3
+60:Anderson .Paak/Malibu (2016)/12 Your Prime.mp3
+61:Anderson .Paak/Malibu (2016)/13 Come Down.mp3
+62:Anderson .Paak/Malibu (2016)/14 Silicon Valley.mp3
+63:Anderson .Paak/Malibu (2016)/15 Celebrate.mp3
+64:Anderson .Paak/Malibu (2016)/16 The Dreamer (feat. Talib Kweli & Timan Family Choir).mp3
 playlist_end
