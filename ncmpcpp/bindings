@@ -444,9 +444,6 @@
 #def_key "g"
 #  jump_to_position_in_song
 #
-#def_key "l"
-#  show_lyrics
-#
 #def_key "ctrl-v"
 #  select_range
 #
@@ -548,3 +545,5 @@ def_key "k"
 def_key "j"
   scroll_down
 
+def_key "L"
+ show_lyrics
