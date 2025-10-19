@@ -1,25 +1,36 @@
-# folder view configuration files
-.DS_Store
-Desktop.ini
-
-# thumbnail cache files
-._*
-Thumbs.db
-
 # external disks files
 .Spotlight-V100
 .Trashes
 *.pid
-mpd/mpd.log
-mpd/mpd.pid
+
+
+# folder view configuration files
+.DS_Store
+Desktop.ini
+
+
+# general
+*.log
+
+
+# mpv
+mpv/shaders/cache/
+
+
+# ncmpcpp
+ncmpcpp/patterns.list
+
+
+# neovim
+nvim/lazy-lock.json
+
+
+# npm
 /npm/_cacache
 /npm/_logs
-*.log
-nvim/lazy-lock.json
-mpd/mpdstate
 npm/_update-notifier-last-checked
-mpd/mpdstate
-mpd/mpd.log
-mpd/mpdstate
-nvim/lazy-lock.json
-mpd/mpdstate
+
+
+# thumbnail cache files
+._*
+Thumbs.db
