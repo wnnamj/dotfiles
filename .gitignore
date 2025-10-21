@@ -13,8 +13,13 @@ Desktop.ini
 *.log
 
 
+# mpd
+mpd/mpdstate
+
+
 # mpv
 mpv/shaders/cache/
+
 
 
 # ncmpcpp
