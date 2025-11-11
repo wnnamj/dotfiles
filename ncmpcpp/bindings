@@ -211,16 +211,10 @@
 #  play_item
 #
 #def_key "space"
-#  add_item_to_playlist
-#
-#def_key "space"
 #  toggle_lyrics_update_on_song_change
 #
 #def_key "space"
 #  toggle_visualization_type
-#
-#def_key "delete"
-#  delete_playlist_items
 #
 #def_key "delete"
 #  delete_browser_items
@@ -306,9 +300,6 @@
 #def_key "s"
 #  stop
 #
-#def_key "p"
-#  pause
-#
 #def_key ">"
 #  next
 #
@@ -330,16 +321,10 @@
 #def_key "backspace"
 #  play
 #
-#def_key "f"
-#  seek_forward
-#
-#def_key "b"
-#  seek_backward
-#
 #def_key "r"
 #  toggle_repeat
 #
-#def_key "z"
+#def_key "ctrl-z"
 #  toggle_random
 #
 #def_key "y"
@@ -471,18 +456,6 @@
 #def_key "C"
 #  crop_main_playlist
 #
-#def_key "m"
-#  move_sort_order_up
-#
-#def_key "m"
-#  move_selected_items_up
-#
-#def_key "n"
-#  move_sort_order_down
-#
-#def_key "n"
-#  move_selected_items_down
-#
 #def_key "M"
 #  move_selected_items_to
 #
@@ -530,6 +503,7 @@
 #
 #def_key "ctrl-l"
 #  toggle_screen_lock
+
 def_key "q"
   quit
 
@@ -547,3 +521,42 @@ def_key "j"
 
 def_key "L"
  show_lyrics
+
+def_key "K"
+  select_item
+  scroll_up
+
+def_key "J"
+  select_item
+  scroll_down
+
+def_key "z"
+  select_item
+
+def_key "ctrl-k"
+  move_sort_order_up
+
+def_key "ctrl-k"
+  move_selected_items_up
+
+def_key "ctrl-j"
+  move_sort_order_down
+
+def_key "ctrl-j"
+  move_selected_items_down
+
+def_key "."
+  seek_forward
+
+def_key ","
+  seek_backward
+
+def_key "D"
+  delete_playlist_items
+
+# def_key "space"
+#   pause
+
+# def_key "space"
+#   add_item_to_playlist
+
