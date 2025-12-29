@@ -15,11 +15,11 @@ Desktop.ini
 
 # mpd
 mpd/mpdstate
+mpd/mpd.db
 
 
 # mpv
 mpv/shaders/cache/
-
 
 
 # ncmpcpp
