@@ -98,8 +98,47 @@ source $ZSH/oh-my-zsh.sh
 # - $ZSH_CUSTOM/aliases.zsh
 # - $ZSH_CUSTOM/macos.zsh
 # For a full list of active aliases, run `alias`.
+
+# binds
+bindkey "^h" beginning-of-line
+bindkey "^l" end-of-line
+bindkey "^j" backward-word
+bindkey "^k" forward-word
+bindkey "^J" history-search-forward
+bindkey "^K" history-search-backward
+
+
+##### zsh #####
+alias rz="source ~/.zshrc"
+alias rzc="source ~/.zshrc | clear"
+
+
+##### activations #####
 alias n="nvim"
 alias np="ncmpcpp"
+alias c3="cal -3"
+alias notifyDone="terminal-notifier -title 'Project' -subtitle 'Done with task!' -message 'Finished'"
+
+
+##### file manipulation #####
+alias unlock="xattr -d com.apple.quarantine"
+alias hide="chflags hidden"
+alias md="mkdir -p"
+alias edit="n ~/.zshrc"
+
+
+##### finding files #####
+alias f-dots="find '/Volumes/T7' -name '*._*'"
+alias f-thumb="find '/Volumes/T7' -name '*Thumbs.db*'"
+alias f-tmp="find '/Volumes/T7' -name '*.tmp*'"
+alias f-ds="find '/Volumes/T7' -name '*.DS_Store*'"
+alias cache="rm -r '/Volumes/T7/admin/adobe/afterfx/Adobe/After Effects/25.0'"
+alias f-all="f-dots | f-thumb | f-tmp | f-ds"
+alias f-all-d="f-dots -delete | f-thumb -delete | f-tmp -delete | f-ds -delete"
+
+
+
+##########################################
 
 function cling() {
     local folders=()
