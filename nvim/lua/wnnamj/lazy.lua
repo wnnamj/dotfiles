@@ -20,3 +20,4 @@ require("lazy").setup({ { import = "wnnamj.plugins" }, { import = "wnnamj.plugin
     notify = false,
   },
 })
+
