@@ -70,7 +70,8 @@ export ZSH="$HOME/.oh-my-zsh"
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
-plugins=(git)
+plugins=(git fzf)
+export FZF_BASE=/opt/homebrew/Cellar/fzf/0.67.0/bin/fzf
 
 source $ZSH/oh-my-zsh.sh
 
@@ -99,24 +100,26 @@ source $ZSH/oh-my-zsh.sh
 # - $ZSH_CUSTOM/macos.zsh
 # For a full list of active aliases, run `alias`.
 
-# binds
-bindkey "^h" beginning-of-line
-bindkey "^l" end-of-line
-bindkey "^j" backward-word
-bindkey "^k" forward-word
-bindkey "^J" history-search-forward
-bindkey "^K" history-search-backward
+
+##### binds #####
+# bindkey "^h" beginning-of-line
+# bindkey "^l" end-of-line
+# bindkey "^j" backward-word
+# bindkey "^k" forward-word
+# bindkey "^J" history-search-forward
+# bindkey "^K" history-search-backward
 
 
 ##### zsh #####
-alias rz="source ~/.zshrc"
-alias rzc="source ~/.zshrc | clear"
+alias rz="source ~/.zshrc;clear"
 
 
-##### activations #####
+##### activate #####
 alias n="nvim"
 alias np="ncmpcpp"
+alias notes="n '/Volumes/T7/documents/notes'"
 alias c3="cal -3"
+alias macutil="open /Applications/MacUtil-Universal.app"
 alias notifyDone="terminal-notifier -title 'Project' -subtitle 'Done with task!' -message 'Finished'"
 
 
@@ -124,7 +127,22 @@ alias notifyDone="terminal-notifier -title 'Project' -subtitle 'Done with task!'
 alias unlock="xattr -d com.apple.quarantine"
 alias hide="chflags hidden"
 alias md="mkdir -p"
-alias edit="n ~/.zshrc"
+
+
+##### homebrew #####
+alias bi="brew install"
+alias bu="brew uninstall"
+alias bl="brew list"
+alias bp="brew --prefix"
+alias br="brew services restart"
+
+
+##### config #####
+alias ez="n ~/.zshrc"
+alias en="n ~/.config/nvim"
+alias enp="n ~/.dotfiles/ncmpcpp/ncmpcpp.conf"
+alias eg="n ~/.config/ghostty/config"
+alias eyt="n ~/.config/yt-dlp/yt-dlp.conf"
 
 
 ##### finding files #####
@@ -132,22 +150,11 @@ alias f-dots="find '/Volumes/T7' -name '*._*'"
 alias f-thumb="find '/Volumes/T7' -name '*Thumbs.db*'"
 alias f-tmp="find '/Volumes/T7' -name '*.tmp*'"
 alias f-ds="find '/Volumes/T7' -name '*.DS_Store*'"
-alias cache="rm -r '/Volumes/T7/admin/adobe/afterfx/Adobe/After Effects/25.0'"
-alias f-all="f-dots | f-thumb | f-tmp | f-ds"
+alias f-log="find '/Volumes/T7' -name '*.log*'"
+alias f-all="f-dots;f-thumb;f-tmp;f-ds"
 alias f-all-d="f-dots -delete | f-thumb -delete | f-tmp -delete | f-ds -delete"
+alias cache="rm -r '/Volumes/T7/admin/adobe/afterfx/Adobe/After Effects/25.0';terminal-notifier -contentImage ~/Documents/Admin/terminal-notifier/images/afterfx-app.png -title 'After Effects' -message 'Media and disk cache all cleared'"
 
 
-
-##########################################
-
-function cling() {
-    local folders=()
-    for arg in "$@"; do
-        if [ -d "$arg" ]; then
-            folders+=("$arg")
-        else [ -f "$arg" ]
-            folders+=("$(dirname "$arg")")
-        fi
-    done
-    open -a Cling "${folders[@]}"
-}
+##### change directories #####
+alias music="cd '/Volumes/T7/media/music/Media.localized/Music'"
