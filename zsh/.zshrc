@@ -2,7 +2,7 @@
 # export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
 
 # Path to your Oh My Zsh installation.
-export ZSH="$HOME/.oh-my-zsh"
+export ZSH="~/.oh-my-zsh"
 
 # Set name of the theme to load --- if set to "random", it will
 # load a random theme each time Oh My Zsh is loaded, in which case,
@@ -71,9 +71,9 @@ export ZSH="$HOME/.oh-my-zsh"
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
 plugins=(git fzf)
-export FZF_BASE=/opt/homebrew/Cellar/fzf/0.67.0/bin/fzf
+# export FZF_BASE=/opt/homebrew/Cellar/fzf/0.67.0/bin/fzf
 
-source $ZSH/oh-my-zsh.sh
+# source $ZSH/oh-my-zsh.sh
 
 # User configuration
 
@@ -110,16 +110,17 @@ source $ZSH/oh-my-zsh.sh
 # bindkey "^K" history-search-backward
 
 
-##### zsh #####
+##### reload #####
 alias rz="source ~/.zshrc;clear"
+alias rway="pkill waybar && waybar &"
+alias rmpd="pkill mpd && mpd &"
 
 
 ##### activate #####
 alias n="nvim"
 alias np="ncmpcpp"
-alias notes="n '/Volumes/T7/documents/notes'"
 alias c3="cal -3"
-alias macutil="open /Applications/MacUtil-Universal.app"
+alias macu="open /Applications/MacUtil-Universal.app"
 alias notifyDone="terminal-notifier -title 'Project' -subtitle 'Done with task!' -message 'Finished'"
 
 
@@ -127,34 +128,40 @@ alias notifyDone="terminal-notifier -title 'Project' -subtitle 'Done with task!'
 alias unlock="xattr -d com.apple.quarantine"
 alias hide="chflags hidden"
 alias md="mkdir -p"
+alias ll="ls -1"
 
 
-##### homebrew #####
+##### package manager #####
 alias bi="brew install"
 alias bu="brew uninstall"
 alias bl="brew list"
 alias bp="brew --prefix"
 alias br="brew services restart"
+alias dnf-i="sudo dnf install"
 
 
 ##### config #####
-alias ez="n ~/.zshrc"
-alias en="n ~/.config/nvim"
-alias enp="n ~/.dotfiles/ncmpcpp/ncmpcpp.conf"
-alias eg="n ~/.config/ghostty/config"
-alias eyt="n ~/.config/yt-dlp/yt-dlp.conf"
+alias ezsh="n ~/.zshrc"
+alias envi="n ~/.config/nvim"
+alias encp="n ~/.config/ncmpcpp/ncmpcpp.conf"
+alias empd="n ~/.config/mpd/mpd.conf"
+alias egho="n ~/.config/ghostty/config"
+alias eytd="n ~/.config/yt-dlp/yt-dlp.conf"
+alias ehyp="n ~/.config/hypr/hyprland.conf"
+alias eway="n ~/.config/waybar/config.jsonc"
 
 
 ##### finding files #####
-alias f-dots="find '/Volumes/T7' -name '*._*'"
-alias f-thumb="find '/Volumes/T7' -name '*Thumbs.db*'"
-alias f-tmp="find '/Volumes/T7' -name '*.tmp*'"
-alias f-ds="find '/Volumes/T7' -name '*.DS_Store*'"
-alias f-log="find '/Volumes/T7' -name '*.log*'"
-alias f-all="f-dots;f-thumb;f-tmp;f-ds"
-alias f-all-d="f-dots -delete | f-thumb -delete | f-tmp -delete | f-ds -delete"
-alias cache="rm -r '/Volumes/T7/admin/adobe/afterfx/Adobe/After Effects/25.0';terminal-notifier -contentImage ~/Documents/Admin/terminal-notifier/images/afterfx-app.png -title 'After Effects' -message 'Media and disk cache all cleared'"
+alias fdots="find ~/.ext-storage/ -name '*._*'"
+alias fthumb="find ~/.ext-storage/ -name '*Thumbs.db*'"
+alias ftmp="find ~/.ext-storage/ -name '*.tmp*'"
+alias fds="find ~/.ext-storage/ -name '*.DS_Store*'"
+alias flog="find ~/.ext-storage/ -name '*.log*'"
+alias fall="fdots;fthumb;ftmp;fds"
+alias fall-d="fdots -delete | fthumb -delete | ftmp -delete | fds -delete"
+alias cache="rm -r '~/.ext-storage/admin/adobe/afterfx/Adobe/After Effects/25.0';terminal-notifier -contentImage ~/Documents/Admin/terminal-notifier/images/afterfx-app.png -title 'After Effects' -message 'Media and disk cache all cleared'"
 
 
-##### change directories #####
-alias music="cd '/Volumes/T7/media/music/Media.localized/Music'"
+##### open/change directories #####
+alias music="cd ~/.ext-storage/media/music/Media.localized/Music"
+alias notes="n ~/.ext-storage/documents/notes"
