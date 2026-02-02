@@ -13,7 +13,7 @@ Desktop.ini
 *.log
 
 # karabiner
-/karabiner/automatic_backups
+/karabiner/.config/automatic_backups
 
 # mpd
 mpd/mpdstate
