@@ -1,17 +1,17 @@
-# Theme and plugin manager
+# theme and plugin manager
 [[ -f ~/.dotfiles/zsh/env/zsh-manager.zsh ]] && source ~/.dotfiles/zsh/env/zsh-manager.zsh
 
-# Plugins
+# plugins
 [[ -f ~/.dotfiles/zsh/env/plugins.zsh ]] && source ~/.dotfiles/zsh/env/plugins.zsh
 
-# Keybinds
+# keybinds
 [[ -f ~/.dotfiles/zsh/env/keybinds.zsh ]] && source ~/.dotfiles/zsh/env/keybinds.zsh
 
-# History and completion
+# history and completion
 [[ -f ~/.dotfiles/zsh/env/hist-comp.zsh ]] && source ~/.dotfiles/zsh/env/hist-comp.zsh
 
-# Aliases
+# aliases
 [[ -f ~/.dotfiles/zsh/env/aliases.zsh ]] && source ~/.dotfiles/zsh/env/aliases.zsh
 
-# Shell integrations
+# shell integrations
 [[ -f ~/.dotfiles/zsh/env/shell-integrations.zsh ]] && source ~/.dotfiles/zsh/env/shell-integrations.zsh
