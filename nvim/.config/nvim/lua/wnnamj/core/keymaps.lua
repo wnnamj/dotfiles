@@ -9,6 +9,16 @@ local keymap = vim.keymap -- for conciseness
 -- use jk to exit insert mode
 keymap.set("i", "jk", "<ESC>", { desc = "Exit insert mode with jk" })
 
+-- move by character
+vim.keymap.set("i", "<c-h>", "<left>", { noremap = true })
+vim.keymap.set("i", "<c-j>", "<down>", { noremap = true })
+vim.keymap.set("i", "<c-k>", "<up>", { noremap = true })
+vim.keymap.set("i", "<c-l>", "<right>", { noremap = true })
+
+-- move by word
+vim.keymap.set("i", "<c-w>", "<C-o>w", { noremap = true })
+vim.keymap.set("i", "<c-b>", "<C-o>b", { noremap = true })
+
 -- clear search highlights
 keymap.set("n", "<leader>nh", ":nohl<CR>", { desc = "Clear search highlights" })
 
