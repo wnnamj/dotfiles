@@ -41,3 +41,6 @@ npm/_update-notifier-last-checked
 # thumbnail cache files
 ._*
 Thumbs.db
+/mpv/.config/mpv/shaders
+/variables/images
+/karabiner/automatic_backups
