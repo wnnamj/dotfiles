@@ -15,3 +15,8 @@
 
 # shell integrations
 [[ -f ~/.dotfiles/zsh/env/shell-integrations.zsh ]] && source ~/.dotfiles/zsh/env/shell-integrations.zsh
+
+# functions
+# [[ -f ~/.dotfiles/zsh/functions/base64-decode.sh ]] && source ~/.dotfiles/zsh/functions/base64-decode.sh
+export PATH="/opt/homebrew/opt/util-linux/bin:$PATH"
+export PATH="/opt/homebrew/opt/util-linux/sbin:$PATH"

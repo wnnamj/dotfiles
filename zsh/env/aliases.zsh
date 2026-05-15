@@ -7,7 +7,7 @@ alias rmpd="pkill mpd && mpd &"
 alias n="nvim"
 alias lg="lazygit"
 alias np="ncmpcpp"
-alias c3="cal -3"
+alias cal3="cal -3"
 alias macu="open /Applications/MacUtil-Universal.app"
 alias notifyDone="terminal-notifier -title 'Project' -subtitle 'Done with task!' -message 'Finished'"
 
@@ -19,6 +19,7 @@ alias ms="ln -S"
 alias ll="ls -1"
 alias ls="eza --icons=always"
 alias cd="z"
+alias lsblk="diskutil list"
 
 ## package manager ##
 alias bi="brew install"
@@ -26,6 +27,7 @@ alias bu="brew uninstall"
 alias bl="brew list"
 alias bp="brew --prefix"
 alias br="brew services restart"
+alias buu="brew upgrade && brew update"
 alias dnf-i="sudo dnf install"
 
 ## config ##
@@ -44,8 +46,8 @@ alias fthumb="find ~/.ext-storage/ -name '*Thumbs.db*'"
 alias ftmp="find ~/.ext-storage/ -name '*.tmp*'"
 alias fds="find ~/.ext-storage/ -name '*.DS_Store*'"
 alias flog="find ~/.ext-storage/ -name '*.log*'"
-alias fall="fdots;fthumb;ftmp;fds"
-alias fall-d="fdots -delete;fthumb -delete;ftmp -delete;fds -delete"
+alias fall="fdots && fthumb && ftmp && fds"
+alias fall-d="fdots -delete && fthumb -delete && ftmp -delete && fds -delete"
 alias cache="rm -r 'Documents/Adobe/After Effects/cache/';terminal-notifier -contentImage ~/Documents/Admin/terminal-notifier/images/afterfx-app.png -title 'After Effects' -message 'Media and disk cache all cleared'"
 
 ## open/change directories ##
@@ -54,3 +56,8 @@ alias notes="n ~/Documents/Notes/"
 
 ## yt-dlp ##
 alias ytmp3="yt-dlp -t mp3 --embed-thumbnail --add-metadata --metadata-from-title '%(title)s' --parse-metadata 'title:%(title)s' --parse-metadata 'uploader:%(artist)s' --output '%(title)s.%(ext)s'"
+alias ytmp4="yt-dlp -t mp4 --embed-thumbnail --add-metadata --metadata-from-title '%(title)s' --parse-metadata 'title:%(title)s' --parse-metadata 'uploader:%(artist)s' --output '%(title)s.%(ext)s'"
+
+## misc ##
+alias b64d="pbpaste | base64 --decode"
+alias b64="pbpaste | base64"
