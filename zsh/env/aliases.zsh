@@ -54,12 +54,14 @@ alias fall="fdots && fthumb && ftmp && fds"
 alias fall-d="fdots -delete && fthumb -delete && ftmp -delete && fds -delete"
 alias cache="rm -r 'Documents/Adobe/After Effects/cache/';terminal-notifier -contentImage ~/Documents/Admin/terminal-notifier/images/afterfx-app.png -title 'After Effects' -message 'Media and disk cache all cleared'"
 
-## open/change directories ##
-alias docs="cd ~/Documents"
+## directory navigation ##
 alias desk="cd ~/Desktop"
+alias docs="cd ~/Documents"
+alias notes="n ~/Documents/Notes"
+alias repo="cd ~/Documents/Projects/repositories && ll"
+alias music="cd '/Music'"
 alias dots="cd ~/.dotfiles"
-alias music="cd '/Music/Music Library'"
-alias notes="n ~/Documents/Notes/"
+
 
 ## yt-dlp ##
 alias ytmp3="yt-dlp -t mp3 --embed-thumbnail --add-metadata --metadata-from-title '%(title)s' --parse-metadata 'title:%(title)s' --parse-metadata 'uploader:%(artist)s' --output '%(title)s.%(ext)s'"
