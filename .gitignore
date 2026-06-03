@@ -13,7 +13,9 @@ Desktop.ini
 *.log
 
 # karabiner
-/karabiner/.config/automatic_backups
+/karabiner/automatic_backups
+/karabiner/.config/karabiner/automatic_backups
+
 
 # mpd
 mpd/mpdstate
@@ -43,4 +45,3 @@ npm/_update-notifier-last-checked
 Thumbs.db
 /mpv/.config/mpv/shaders
 /variables/images
-/karabiner/automatic_backups
