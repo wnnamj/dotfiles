@@ -7,8 +7,6 @@ alias rmpd="pkill mpd && mpd &"
 alias n="nvim"
 alias np="ncmpcpp"
 alias cal3="cal -3"
-alias macu="open /Applications/MacUtil-Universal.app"
-alias notifyDone="terminal-notifier -title 'Project' -subtitle 'Done with task!' -message 'Finished'"
 
 ## git ##
 alias gc="git clone"
@@ -19,11 +17,14 @@ alias unlock="xattr -d com.apple.quarantine"
 alias hide="chflags hidden"
 alias md="mkdir -p"
 alias ms="ln -S"
+alias lsblk="diskutil list"
+alias xx="chmod +x"
+
+## navigation ##
+alias ..="z ../"
 alias ll="ls -1"
 alias ls="eza --icons=always"
 alias cd="z"
-alias lsblk="diskutil list"
-alias xx="chmod +x"
 
 ## package manager ##
 alias bi="brew install"
@@ -52,7 +53,6 @@ alias fds="find ~/.ext-storage/ -name '*.DS_Store*'"
 alias flog="find ~/.ext-storage/ -name '*.log*'"
 alias fall="fdots && fthumb && ftmp && fds"
 alias fall-d="fdots -delete && fthumb -delete && ftmp -delete && fds -delete"
-alias cache="rm -r 'Documents/Adobe/After Effects/cache/';terminal-notifier -contentImage ~/Documents/Admin/terminal-notifier/images/afterfx-app.png -title 'After Effects' -message 'Media and disk cache all cleared'"
 
 ## directory navigation ##
 alias desk="cd ~/Desktop"
@@ -62,10 +62,9 @@ alias repo="cd ~/Documents/Projects/repositories && ll"
 alias music="cd ~/Music"
 alias dots="cd ~/.dotfiles"
 
-
 ## yt-dlp ##
-alias ytmp3="yt-dlp -t mp3 --embed-thumbnail --add-metadata --metadata-from-title '%(title)s' --parse-metadata 'title:%(title)s' --parse-metadata 'uploader:%(artist)s' --output '%(title)s.%(ext)s'"
-alias ytmp4="yt-dlp -t mp4 --embed-thumbnail --add-metadata --metadata-from-title '%(title)s' --parse-metadata 'title:%(title)s' --parse-metadata 'uploader:%(artist)s' --output '%(title)s.%(ext)s'"
+alias ytmp3="yt-dlp -t mp3 --cookies-from-browser --add-metadata --metadata-from-title '%(title)s' --parse-metadata 'title:%(title)s' --parse-metadata 'uploader:%(artist)s' --output '%(title)s.%(ext)s'"
+alias ytmp4="yt-dlp -t mp4 --cookies-from-browser --embed-thumbnail --add-metadata --metadata-from-title '%(title)s' --parse-metadata 'title:%(title)s' --parse-metadata 'uploader:%(artist)s' --output '%(title)s.%(ext)s'"
 
 ## misc ##
 alias b64d="pbpaste | base64 --decode"
