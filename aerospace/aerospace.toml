@@ -1,0 +1,123 @@
+# all possible modifiers: cmd, alt, ctrl, shift
+
+# all possible keys:
+# - letters.        a, b, c, ..., z
+# - numbers.        0, 1, 2, ..., 9
+# - keypad numbers. keypad0, keypad1, keypad2, ..., keypad9
+# - f-keys.         f1, f2, ..., f20
+# - special keys.   minus, equal, period, comma, slash, backslash, quote, semicolon, backtick,
+#                   leftsquarebracket, rightsquarebracket, space, enter, esc, backspace, tab
+# - keypad special. keypadclear, keypaddecimalmark, keypaddivide, keypadenter, keypadequal,
+#                   keypadminus, keypadmultiply, keypadplus
+# - arrows.         left, down, up, right
+
+
+# start aerospace at login
+
+start-at-login = true
+
+# normalizations
+
+enable-normalization-flatten-containers = true
+enable-normalization-opposite-orientation-for-nested-containers = true
+
+# padding
+
+accordion-padding = 32
+
+# possible values: tiles|accordion
+
+default-root-container-layout = 'tiles'
+
+# possible values: horizontal|vertical|auto
+
+default-root-container-orientation = 'auto'
+
+# possible values: (qwerty|dvorak)
+
+key-mapping.preset = 'qwerty'
+
+# mouse follows focus when focused monitor changes
+
+# on-focused-monitor-changed = ['move-mouse monitor-lazy-center']
+# on-focus-changed = 'move-mouse window-lazy-center'
+
+# gaps between windows
+
+[gaps]
+inner.horizontal = 16
+inner.vertical =   16
+outer.left =       16
+outer.bottom =     16
+outer.top =        16
+outer.right =      16
+
+# 'main' binding mode declaration
+
+# 'main' binding mode must be always presented
+
+[mode.main.binding]
+
+alt-slash = 'layout tiles horizontal vertical'
+alt-comma = 'layout accordion horizontal vertical'
+
+ctrl-cmd-shift-alt-h = 'move left'
+ctrl-cmd-shift-alt-j = 'move down'
+ctrl-cmd-shift-alt-k = 'move up'
+ctrl-cmd-shift-alt-l = 'move right'
+
+# workspace
+
+ctrl-cmd-shift-alt-1 = 'workspace 1'
+ctrl-cmd-shift-alt-2 = 'workspace 2'
+ctrl-cmd-shift-alt-3 = 'workspace 3'
+ctrl-cmd-shift-alt-4 = 'workspace 4'
+ctrl-cmd-shift-alt-5 = 'workspace 5'
+ctrl-cmd-shift-alt-6 = 'workspace 6'
+ctrl-cmd-shift-alt-7 = 'workspace 7'
+ctrl-cmd-shift-alt-8 = 'workspace 8'
+ctrl-cmd-shift-alt-9 = 'workspace 9'
+
+ctrl-cmd-shift-alt-keypad1 = 'workspace 1'
+ctrl-cmd-shift-alt-keypad2 = 'workspace 2'
+ctrl-cmd-shift-alt-keypad3 = 'workspace 3'
+ctrl-cmd-shift-alt-keypad4 = 'workspace 4'
+ctrl-cmd-shift-alt-keypad5 = 'workspace 5'
+ctrl-cmd-shift-alt-keypad6 = 'workspace 6'
+ctrl-cmd-shift-alt-keypad7 = 'workspace 7'
+ctrl-cmd-shift-alt-keypad8 = 'workspace 8'
+ctrl-cmd-shift-alt-keypad9 = 'workspace 9'
+
+alt-1 = 'move-node-to-workspace 1'
+alt-2 = 'move-node-to-workspace 2'
+alt-3 = 'move-node-to-workspace 3'
+alt-4 = 'move-node-to-workspace 4'
+alt-5 = 'move-node-to-workspace 5'
+alt-6 = 'move-node-to-workspace 6'
+
+# window things
+
+alt-shift-minus = 'resize smart -100'
+alt-shift-equal = 'resize smart +100'
+
+cmd-shift-slash = 'fullscreen'
+
+ctrl-tab = 'workspace-back-and-forth'
+
+alt-shift-tab = 'move-workspace-to-monitor --wrap-around next'
+
+# modes
+
+ctrl-cmd-shift-alt-semicolon = 'mode service'
+
+[mode.service.binding]
+
+esc = ['reload-config', 'mode main']
+r = ['flatten-workspace-tree', 'mode main'] # reset layout
+f = ['layout floating tiling', 'mode main'] # toggle between floating and tiling layout
+backspace = ['close-all-windows-but-current', 'mode main']
+
+# alt-shift-h = ['join-with left', 'mode main']
+# alt-shift-j = ['join-with down', 'mode main']
+# alt-shift-k = ['join-with up', 'mode main']
+# alt-shift-l = ['join-with right', 'mode main']
