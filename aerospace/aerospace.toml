@@ -113,8 +113,8 @@ alt-9 = 'move-node-to-workspace 9'
 
 # window changes
 
-cmd-shift-minus = 'resize smart -100'
-cmd-shift-equal = 'resize smart +100'
+cmd-shift-minus = 'resize smart -50'
+cmd-shift-equal = 'resize smart +50'
 
 cmd-shift-slash = 'fullscreen'
 # ctrl-tab = 'workspace-back-and-forth'
