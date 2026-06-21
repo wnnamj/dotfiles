@@ -37,8 +37,8 @@ default-root-container-orientation = 'auto'
 
 key-mapping.preset = 'qwerty'
 
+on-focus-changed = 'move-mouse window-lazy-center'
 # on-focused-monitor-changed = ['move-mouse monitor-lazy-center']
-# on-focus-changed = 'move-mouse window-lazy-center'
 
 # gaps between windows
 
@@ -56,15 +56,28 @@ outer.right =      16
 
 [mode.main.binding]
 
+# window modes
+
 alt-slash = 'layout tiles horizontal vertical'
 alt-comma = 'layout accordion horizontal vertical'
+
+# window navigation
 
 ctrl-cmd-shift-alt-h = 'move left'
 ctrl-cmd-shift-alt-j = 'move down'
 ctrl-cmd-shift-alt-k = 'move up'
 ctrl-cmd-shift-alt-l = 'move right'
 
-# workspace
+# window focusing
+
+ctrl-alt-h = 'focus left'
+ctrl-alt-j = 'focus down'
+ctrl-alt-k = 'focus up'
+ctrl-alt-l = 'focus right'
+
+# workspaces
+#
+# switch workspace
 
 ctrl-cmd-shift-alt-1 = 'workspace 1'
 ctrl-cmd-shift-alt-2 = 'workspace 2'
@@ -86,6 +99,8 @@ ctrl-cmd-shift-alt-keypad7 = 'workspace 7'
 ctrl-cmd-shift-alt-keypad8 = 'workspace 8'
 ctrl-cmd-shift-alt-keypad9 = 'workspace 9'
 
+# move window to workspace
+
 alt-1 = 'move-node-to-workspace 1'
 alt-2 = 'move-node-to-workspace 2'
 alt-3 = 'move-node-to-workspace 3'
@@ -96,14 +111,14 @@ alt-7 = 'move-node-to-workspace 7'
 alt-8 = 'move-node-to-workspace 8'
 alt-9 = 'move-node-to-workspace 9'
 
-# window things
+# window changes
 
-alt-shift-minus = 'resize smart -100'
-alt-shift-equal = 'resize smart +100'
+cmd-shift-minus = 'resize smart -100'
+cmd-shift-equal = 'resize smart +100'
 
 cmd-shift-slash = 'fullscreen'
-ctrl-tab = 'workspace-back-and-forth'
-alt-shift-tab = 'move-workspace-to-monitor --wrap-around next'
+# ctrl-tab = 'workspace-back-and-forth'
+# alt-shift-tab = 'move-workspace-to-monitor --wrap-around next'
 
 # modes
 
@@ -115,8 +130,3 @@ esc = ['reload-config', 'mode main']
 r = ['flatten-workspace-tree', 'mode main'] # reset layout
 f = ['layout floating tiling', 'mode main'] # toggle between floating and tiling layout
 backspace = ['close-all-windows-but-current', 'mode main']
-
-# alt-shift-h = ['join-with left', 'mode main']
-# alt-shift-j = ['join-with down', 'mode main']
-# alt-shift-k = ['join-with up', 'mode main']
-# alt-shift-l = ['join-with right', 'mode main']
