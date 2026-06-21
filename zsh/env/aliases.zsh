@@ -21,6 +21,7 @@ alias lsblk="diskutil list"
 alias xx="chmod +x"
 
 ## navigation ##
+alias ya="yazi"
 alias ..="z ../"
 alias ll="ls -1"
 alias ls="eza --icons=always"
