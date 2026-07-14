@@ -64,8 +64,8 @@ alias music="cd ~/Music"
 alias dots="cd ~/.dotfiles"
 
 ## yt-dlp ##
-alias ytmp3="yt-dlp -t mp3 --cookies-from-browser --add-metadata --metadata-from-title '%(title)s' --parse-metadata 'title:%(title)s' --parse-metadata 'uploader:%(artist)s' --output '%(title)s.%(ext)s'"
-alias ytmp4="yt-dlp -t mp4 --cookies-from-browser --embed-thumbnail --add-metadata --metadata-from-title '%(title)s' --parse-metadata 'title:%(title)s' --parse-metadata 'uploader:%(artist)s' --output '%(title)s.%(ext)s'"
+alias ytmp3="yt-dlp -t mp3 --add-metadata --metadata-from-title '%(title)s' --parse-metadata 'title:%(title)s' --parse-metadata 'uploader:%(artist)s' --output '%(title)s.%(ext)s'"
+alias ytmp4="yt-dlp -t mp4 --embed-thumbnail --add-metadata --metadata-from-title '%(title)s' --parse-metadata 'title:%(title)s' --parse-metadata 'uploader:%(artist)s' --output '%(title)s.%(ext)s'"
 
 ## misc ##
 alias b64d="pbpaste | base64 --decode"
