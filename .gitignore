@@ -23,7 +23,8 @@ mpd/mpd.db
 
 
 # mpv
-mpv/shaders/cache/
+/mpv/.config/mpv/shaders
+mpv/.config/mpv/watch_later
 
 
 # ncmpcpp
@@ -43,5 +44,3 @@ npm/_update-notifier-last-checked
 # thumbnail cache files
 ._*
 Thumbs.db
-/mpv/.config/mpv/shaders
-/variables/images
