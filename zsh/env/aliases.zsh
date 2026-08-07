@@ -70,4 +70,5 @@ alias ytmp4="yt-dlp -t mp4 --embed-thumbnail --add-metadata --metadata-from-titl
 ## misc ##
 alias b64d="pbpaste | base64 --decode"
 alias b64="pbpaste | base64"
-alias magick1200="magick *.jpg -resize 1200x1200! *.jpg"
+alias jpg1200="magick *.jpg -resize 1200x1200! *.jpg"
+alias png1200="magick *.png -resize 1200x1200! *.png"
