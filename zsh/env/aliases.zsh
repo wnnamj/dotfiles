@@ -64,6 +64,14 @@ alias repo="cd ~/Documents/Projects/repositories && ll"
 alias music="cd ~/Music"
 alias dots="cd ~/.dotfiles"
 
+# some tree shortcuts to see only certain depths
+alias l1="tree --dirsfirst -ChFL 1"
+alias l2="tree --dirsfirst -ChFL 2"
+alias l3="tree --dirsfirst -ChFL 3"
+alias l4="tree --dirsfirst -ChFL 4"
+alias l5="tree --dirsfirst -ChFL 5"
+alias l6="tree --dirsfirst -ChFL 6"
+
 ## yt-dlp ##
 alias ytmp3="yt-dlp -t mp3 --add-metadata --metadata-from-title '%(title)s' --parse-metadata 'title:%(title)s' --parse-metadata 'uploader:%(artist)s' --output '%(title)s.%(ext)s'"
 alias ytmp4="yt-dlp -t mp4 --embed-thumbnail --add-metadata --metadata-from-title '%(title)s' --parse-metadata 'title:%(title)s' --parse-metadata 'uploader:%(artist)s' --output '%(title)s.%(ext)s'"
