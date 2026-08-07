@@ -25,6 +25,7 @@ alias ya="yazi"
 alias ..="z ../"
 alias ll="ls -1"
 alias ls="eza --icons=always"
+alias lsd="ls -l | grep '^d'"
 alias cd="z"
 
 ## package manager ##
