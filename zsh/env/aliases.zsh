@@ -37,6 +37,9 @@ alias br="brew services restart"
 alias buu="brew upgrade && brew update"
 alias dnf-i="sudo dnf install"
 
+## scripts ##
+alias syncae="~/Documents/Projects/repositories/scripting/bash/syncae.sh"
+
 ## config ##
 alias ezsh="n ~/.zshrc"
 alias envi="n ~/.config/nvim"
