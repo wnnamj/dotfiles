@@ -20,3 +20,4 @@
 # [[ -f ~/.dotfiles/zsh/functions/base64-decode.sh ]] && source ~/.dotfiles/zsh/functions/base64-decode.sh
 export PATH="/opt/homebrew/opt/util-linux/bin:$PATH"
 export PATH="/opt/homebrew/opt/util-linux/sbin:$PATH"
+typeset -g POWERLEVEL9K_INSTANT_PROMPT=quiet
