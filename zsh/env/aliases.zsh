@@ -34,7 +34,7 @@ alias bu="brew uninstall"
 alias bl="brew list"
 alias bp="brew --prefix"
 alias br="brew services restart"
-alias buu="brew upgrade && brew update"
+alias buu="brew update && brew upgrade"
 alias dnf-i="sudo dnf install"
 
 ## scripts ##
