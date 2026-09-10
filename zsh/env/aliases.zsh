@@ -20,13 +20,15 @@ alias ms="ln -S"
 alias lsblk="diskutil list"
 alias xx="chmod +x"
 
-## navigation ##
+## alias rempapping ##
 alias ya="yazi"
 alias ..="z ../"
 alias ll="ls -1"
 alias ls="eza --icons=always"
 alias lsd="ls -l | grep '^d'"
 alias cd="z"
+alias diff="diff -aBbdipTtw"
+alias rsync="rsync -aPvH --info=progress2"
 
 ## package manager ##
 alias bi="brew install"
@@ -67,7 +69,7 @@ alias repo="cd ~/Documents/Projects/repositories && ll"
 alias music="cd ~/Music"
 alias dots="cd ~/.dotfiles"
 
-# some tree shortcuts to see only certain depths
+## some tree shortcuts to see only celrtain depths ##
 alias l1="tree --dirsfirst -ChFL 1"
 alias l2="tree --dirsfirst -ChFL 2"
 alias l3="tree --dirsfirst -ChFL 3"
