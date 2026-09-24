@@ -66,7 +66,7 @@ alias desk="cd ~/Desktop"
 alias docs="cd ~/Documents"
 alias notes="n ~/Documents/Notes"
 alias repo="cd ~/Documents/Projects/repositories && ll"
-alias music="cd ~/Music"
+alias music="cd ~/Music/Library"
 alias dots="cd ~/.dotfiles"
 
 ## some tree shortcuts to see only celrtain depths ##
