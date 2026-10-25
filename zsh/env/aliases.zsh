@@ -40,7 +40,7 @@ alias buu="brew update && brew upgrade"
 alias dnf-i="sudo dnf install"
 
 ## scripts ##
-alias syncae="~/Documents/Projects/repositories/scripting/bash/sync/syncae.sh"
+alias syncae="~/Documents/Projects/repositories/scripts/bash/sync/syncae.sh"
 
 ## config ##
 alias ezsh="n ~/.zshrc"
