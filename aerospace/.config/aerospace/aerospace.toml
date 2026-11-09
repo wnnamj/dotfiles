@@ -104,8 +104,8 @@ alt-6 = 'move-node-to-workspace 6'
 
 # window changes
 
-cmd-shift-minus = 'resize smart -50'
-cmd-shift-equal = 'resize smart +50'
+ctrl-shift-minus = 'resize smart -50'
+ctrl-shift-equal = 'resize smart +50'
 
 cmd-shift-slash = 'fullscreen'
 cmd-ctrl-alt-shift-n = 'move-workspace-to-monitor --wrap-around next'
