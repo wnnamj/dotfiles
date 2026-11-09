@@ -11,6 +11,9 @@
 #                   keypadminus, keypadmultiply, keypadplus
 # - arrows.         left, down, up, right
 
+# config version
+
+config-version = 2
 
 # start aerospace at login
 
