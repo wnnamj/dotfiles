@@ -1,0 +1,950 @@
+{
+  "general": {
+    "launcherShortcut": "cmd+space",
+    "showInMenuBar": false,
+    "automaticallyCheckForUpdates": true,
+    "popToRootSeconds": 0,
+    "escapeKeyBehavior": "closeAndPopToRoot",
+    "autoSwitchInputSource": null,
+    "supportReminders": true,
+    "language": "en"
+  },
+  "appearance": {
+    "theme": "system",
+    "animations": true,
+    "interfaceSize": "standard",
+    "compactMode": true,
+    "compactBarCommands": [
+      "command:clipboard-history",
+      "command:search-emoji",
+      "command:search-files",
+      "command:search-quicklinks"
+    ],
+    "followCursorAcrossDisplays": true,
+    "dragToReposition": true
+  },
+  "hyperKey": {
+    "key": "none",
+    "includesShift": true,
+    "quickPress": "none",
+    "secureInputCompatibility": false
+  },
+  "calculator": {
+    "numberStyle": "system"
+  },
+  "search": {
+    "showsSuggestions": true,
+    "sensitivity": "medium"
+  },
+  "applications": {
+    "enabled": true,
+    "searchScopes": [
+      "/Applications",
+      "/Applications/Utilities",
+      "/System/Applications",
+      "/System/Applications/Utilities",
+      "/System/Library/CoreServices/Applications",
+      "/System/Volumes/Preboot/Cryptexes/App/System/Applications",
+      "/System/Library/CoreServices/Finder.app",
+      "~/Applications"
+    ],
+    "apps": {
+      "app.zen-browser.zen": {
+        "shortcut": "ctrl+option+shift+cmd+b",
+        "alias": null,
+        "showInLauncher": true
+      },
+      "com.adobe.AfterEffects.application": {
+        "shortcut": "ctrl+option+shift+cmd+f",
+        "alias": null,
+        "showInLauncher": true
+      },
+      "com.adobe.AfterEffectsRenderEngine": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.adobe.illustrator": {
+        "shortcut": "ctrl+option+shift+cmd+i",
+        "alias": null,
+        "showInLauncher": true
+      },
+      "com.apple.AboutThisMacLauncher": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.AddressBook": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Automator": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.BluetoothFileExchange": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Chess": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.ColorSyncUtility": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Console": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.DVDPlayer": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.DeskCam": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Dictionary": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.DigitalColorMeter": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.DirectoryUtility": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.ExpansionSlotUtility": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.FolderActionsSetup": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Home": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.IPAInstaller": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Image_Capture": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Magnifier": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.MigrateAssistant": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Music": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Notes": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Passwords": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.PhotoBooth": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Photos": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Preview": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.QuickTimePlayerX": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.ScreenSharing": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.ScriptEditor2": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Stickies": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.SystemProfiler": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.TV": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Terminal": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Ticket-Viewer": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.VoiceMemos": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.VoiceOverUtility": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.airport.airportutility": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.appleseed.FeedbackAssistant": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.apps.launcher": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.archiveutility": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.audio.AudioMIDISetup": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.backup.launcher": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.bootcampassistant": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.exposelauncher": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.finder": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.finder.Open-AirDrop": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.finder.Open-AllMyFiles": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.finder.Open-Computer": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.finder.Open-Network": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.finder.Open-Recents": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.finder.Open-iCloudDrive": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.findmy": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.freeform": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.games": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.grapher": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.helpviewer": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.iBooksX": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.journal": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.keychainaccess": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.mobilephone": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.news": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.podcasts": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.printcenter": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.reminders": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.screenshot.launcher": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.siri.launcher": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.stocks": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.weather": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.wifi.diagnostics": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.mitchellh.ghostty": {
+        "shortcut": "ctrl+option+shift+cmd+t",
+        "alias": null,
+        "showInLauncher": true
+      },
+      "com.tinyspeck.slackmacgap": {
+        "shortcut": "ctrl+option+shift+cmd+s",
+        "alias": null,
+        "showInLauncher": true
+      },
+      "net.maxon.cinema4d": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "net.maxon.cinema4d.installer.uninstall": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "net.maxon.cinema4dclient": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "net.maxon.cinema4dserver": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "net.maxon.commandline": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "net.maxon.python": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      }
+    }
+  },
+  "systemSettings": {
+    "enabled": true,
+    "panes": {
+      "com.apple.CD-DVD-Settings.extension": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.ClassKit-Settings.extension": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Classroom-Settings.extension": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Coverage-Settings.extension": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Date-Time-Settings.extension": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Desktop-Settings.extension": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Family-Settings.extension": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Focus-Settings.extension": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.FollowUpSettings.FollowUpSettingsExtension": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Game-Center-Settings.extension": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Game-Controller-Settings.extension": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.HeadphoneSettings": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Home.PrivacySettingsExtension": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Internet-Accounts-Settings.extension": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Localization-Settings.extension": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Lock-Screen-Settings.extension": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.NetworkExtensionSettingsUI.NESettingsUIExtension": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Print-Scan-Settings.extension": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Siri-Settings.extension": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Spotlight-Settings.extension": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.SystemProfiler.AboutExtension": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.Transfer-Reset-Settings.extension": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.WalletSettingsExtension": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.systempreferences.AppleIDSettings": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      }
+    }
+  },
+  "systemActions": {
+    "enabled": true,
+    "actions": {
+      "lock-screen": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "sleep": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "sleep-displays": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "restart": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "shut-down": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "log-out": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "show-screen-saver": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "play-pause": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "next-track": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "previous-track": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "toggle-mute": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "volume-up": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "volume-down": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "set-volume": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "volume-0": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "volume-25": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "volume-50": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "volume-75": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "volume-100": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "show-desktop": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "toggle-system-appearance": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "toggle-stage-manager": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "open-trash": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "empty-trash": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "eject-all-disks": {
+        "shortcut": "ctrl+option+shift+cmd+e",
+        "alias": null,
+        "showInLauncher": true
+      },
+      "toggle-hidden-files": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "hide-all-apps-except-frontmost": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "unhide-all-hidden-apps": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "toggle-bluetooth": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      }
+    }
+  },
+  "commands": {
+    "builtInEnabled": true,
+    "builtIn": {
+      "calculator-history": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "open-camera": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "define": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "export-settings": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "import-settings": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "import-from-raycast": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "check-for-updates": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "settings": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "about": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "support": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      }
+    },
+    "enabled": false,
+    "showInLauncher": true
+  },
+  "quicklinks": {
+    "enabled": false,
+    "showInLauncher": true,
+    "opensNewWindow": false,
+    "passesSelectedText": false,
+    "confirmsBeforeDelete": true,
+    "commands": {}
+  },
+  "appleShortcuts": {
+    "enabled": false
+  },
+  "ai": {
+    "enabled": false,
+    "webSearch": false,
+    "choices": true,
+    "expandsReasoning": false,
+    "systemPrompt": "",
+    "systemPromptEnabled": true,
+    "retentionDays": "forever",
+    "opensTo": "recent",
+    "newChatAfterMinutes": 5,
+    "toolRounds": 25,
+    "commands": {}
+  },
+  "quickActions": {
+    "targetLanguage": "",
+    "commands": {}
+  },
+  "dictation": {
+    "mode": "toggle",
+    "shortcut": null,
+    "playsSounds": true,
+    "model": "redux",
+    "microphone": null,
+    "destination": "paste",
+    "adaptsCapitalization": true,
+    "liveInsertion": false,
+    "releaseAfterMinutes": 1,
+    "language": null
+  },
+  "fileSearch": {
+    "enabled": true,
+    "scopes": [
+      "~"
+    ],
+    "ignorePatterns": [],
+    "removedDefaultPatterns": [],
+    "showInLauncher": false,
+    "commands": {
+      "search-files": {
+        "shortcut": null,
+        "alias": "ff",
+        "showInLauncher": true
+      }
+    }
+  },
+  "notes": {
+    "enabled": false,
+    "rendersMarkdown": true,
+    "showsFormattingBar": true,
+    "showsInMenuBar": false,
+    "folder": null,
+    "commands": {}
+  },
+  "snippets": {
+    "showInLauncher": true,
+    "folder": null,
+    "commands": {}
+  },
+  "navigation": {
+    "enabled": false,
+    "menuSearchShowsAppleMenu": false,
+    "menuSearchDisabledApps": [],
+    "commands": {}
+  },
+  "windowManagement": {
+    "enabled": false,
+    "showInLauncher": false,
+    "gap": 16,
+    "cycle": "sizes",
+    "wrapDisplays": true,
+    "keepProportions": true,
+    "layoutsShowInLauncher": true,
+    "roomsShowInLauncher": true,
+    "shortcuts": {
+      "left-half": "ctrl+option+shift+cmd+h",
+      "right-half": "ctrl+option+shift+cmd+l",
+      "top-half": "ctrl+option+shift+cmd+k",
+      "bottom-half": "ctrl+option+shift+cmd+j",
+      "top-left-quarter": "ctrl+option+shift+cmd+left",
+      "top-right-quarter": "ctrl+option+shift+cmd+up",
+      "bottom-left-quarter": "ctrl+option+shift+cmd+down",
+      "bottom-right-quarter": "ctrl+option+shift+cmd+right",
+      "first-three-fourths": null,
+      "last-three-fourths": null,
+      "first-third": null,
+      "center-third": null,
+      "last-third": null,
+      "first-two-thirds": null,
+      "last-two-thirds": null,
+      "maximize": "ctrl+option+shift+cmd+m",
+      "almost-maximize": null,
+      "reasonable-size": null,
+      "maximize-height": null,
+      "maximize-width": null,
+      "center": null,
+      "center-half": null,
+      "center-two-thirds": "ctrl+option+shift+cmd+'",
+      "make-larger": "ctrl+option+shift+cmd+=",
+      "make-smaller": "ctrl+option+shift+cmd+-",
+      "restore": null,
+      "move-left": null,
+      "move-right": null,
+      "move-up": null,
+      "move-down": null,
+      "move-to-left-edge": null,
+      "move-to-right-edge": null,
+      "move-to-top-edge": null,
+      "move-to-bottom-edge": null,
+      "next-display": null,
+      "previous-display": null,
+      "toggle-fullscreen": null,
+      "previous-space": null,
+      "next-space": null
+    },
+    "aliases": {},
+    "customSizes": [],
+    "layouts": [],
+    "rooms": [],
+    "commands": {}
+  },
+  "clipboard": {
+    "enabled": false,
+    "retentionDays": 90,
+    "defaultAction": "paste",
+    "disabledApps": [
+      "com.apple.keychainaccess",
+      "com.apple.Passwords"
+    ],
+    "commands": {}
+  },
+  "emoji": {
+    "skinTone": "none",
+    "gridColumns": 8,
+    "commands": {}
+  },
+  "calendar": {
+    "showInLauncher": true,
+    "launcherLimit": 5,
+    "span": "todayAndTomorrow",
+    "joinWindowMinutes": 5,
+    "autoJoinConfirms": true,
+    "autoJoinNamedProvidersOnly": false,
+    "meetingBrowser": null,
+    "menuBar": "disabled",
+    "menuBarUpcomingEvents": "today",
+    "menuBarLinkedEventsOnly": true,
+    "menuBarHidesWhenEmpty": false,
+    "hideCurrentEventAfterMinutes": "never",
+    "commands": {}
+  },
+  "extensions": {
+    "showInLauncher": true
+  }
+}
