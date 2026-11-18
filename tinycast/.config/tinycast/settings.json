@@ -14,12 +14,7 @@
     "animations": true,
     "interfaceSize": "standard",
     "compactMode": true,
-    "compactBarCommands": [
-      "command:clipboard-history",
-      "command:search-emoji",
-      "command:search-files",
-      "command:search-quicklinks"
-    ],
+    "compactBarCommands": [],
     "followCursorAcrossDisplays": true,
     "dragToReposition": true
   },
@@ -34,7 +29,7 @@
   },
   "search": {
     "showsSuggestions": true,
-    "sensitivity": "medium"
+    "sensitivity": "low"
   },
   "applications": {
     "enabled": true,
@@ -75,6 +70,11 @@
         "showInLauncher": false
       },
       "com.apple.AddressBook": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.AppStore": {
         "shortcut": null,
         "alias": null,
         "showInLauncher": false
@@ -139,6 +139,11 @@
         "alias": null,
         "showInLauncher": false
       },
+      "com.apple.GenerativePlaygroundApp": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
       "com.apple.Home": {
         "shortcut": null,
         "alias": null,
@@ -195,6 +200,11 @@
         "showInLauncher": false
       },
       "com.apple.QuickTimePlayerX": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.apple.ScreenContinuity": {
         "shortcut": null,
         "alias": null,
         "showInLauncher": false
@@ -850,6 +860,7 @@
   "snippets": {
     "showInLauncher": true,
     "folder": null,
+    "defaultAction": "paste",
     "commands": {}
   },
   "navigation": {
@@ -859,13 +870,13 @@
     "commands": {}
   },
   "windowManagement": {
-    "enabled": false,
+    "enabled": true,
     "showInLauncher": false,
     "gap": 16,
     "cycle": "sizes",
     "wrapDisplays": true,
     "keepProportions": true,
-    "layoutsShowInLauncher": true,
+    "layoutsShowInLauncher": false,
     "roomsShowInLauncher": true,
     "shortcuts": {
       "left-half": "ctrl+option+shift+cmd+h",
@@ -902,11 +913,11 @@
       "move-to-right-edge": null,
       "move-to-top-edge": null,
       "move-to-bottom-edge": null,
-      "next-display": null,
+      "next-display": "ctrl+option+shift+cmd+n",
       "previous-display": null,
-      "toggle-fullscreen": null,
-      "previous-space": null,
-      "next-space": null
+      "toggle-fullscreen": "ctrl+option+shift+cmd+\\",
+      "previous-space": "ctrl+shift+tab",
+      "next-space": "ctrl+tab"
     },
     "aliases": {},
     "customSizes": [],
