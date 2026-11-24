@@ -916,8 +916,8 @@
       "next-display": "ctrl+option+shift+cmd+n",
       "previous-display": null,
       "toggle-fullscreen": "ctrl+option+shift+cmd+\\",
-      "previous-space": "ctrl+shift+tab",
-      "next-space": "ctrl+tab"
+      "previous-space": null,
+      "next-space": null
     },
     "aliases": {},
     "customSizes": [],
