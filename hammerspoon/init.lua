@@ -35,5 +35,18 @@ ht.keywords ={
     rfo = "for ",
     rof = "for ",
     orf = "for ",
+
+    -- date and time
+
+    -- current date
+    _cd = function() return os.date("%y%m%d") end,      -- yymmdd
+    _Cd = function() return os.date("%Y%m%d") end,      -- yyyymmdd
+    _cD = function() return os.date("%Y-%m-%d") end,    -- yyyy-mm-dd
+    _CD = function() return os.date("%Y/%m/%d") end,    -- yyyy/mm/dd
+
+    -- current time
+    _ct = function() return os.date("%H%M") end,        -- hhmm
+    _Ct = function() return os.date("%H:%M") end,       -- hh:mm
+
 }
 ht:start()
