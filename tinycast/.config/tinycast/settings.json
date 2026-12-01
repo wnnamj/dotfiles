@@ -420,6 +420,16 @@
         "alias": null,
         "showInLauncher": false
       },
+      "com.corsair.cue.main.VirtualHIDDeviceDriverManager": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
+      "com.corsair.cue.uninstaller": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      },
       "com.mitchellh.ghostty": {
         "shortcut": "ctrl+option+shift+cmd+t",
         "alias": null,
