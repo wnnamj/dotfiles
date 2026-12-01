@@ -48,5 +48,17 @@ ht.keywords ={
     _ct = function() return os.date("%H%M") end,        -- hhmm
     _Ct = function() return os.date("%H:%M") end,       -- hh:mm
 
+    -- file appends
+
+    -- exports 
+
+    -- h265
+    _h1 = "h265" .. os.date("-%y%m%d-%H%M-") .. "1080p",
+    _h2 = "h265" .. os.date("-%y%m%d-%H%M-") .. "2160p",
+
+    -- prores
+    _p1 = "prores" .. os.date("-%y%m%d-%H%M-") .. "1080p",
+    _p2 = "prores" .. os.date("-%y%m%d-%H%M-") .. "2160p",
+
 }
 ht:start()
