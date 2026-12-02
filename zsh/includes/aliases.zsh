@@ -1,71 +1,68 @@
 ## reload ##
-alias rz="source ~/.zshrc;clear"
 alias rmpd="pkill mpd && mpd &"
+alias rz="source ~/.zshrc;clear"
 
 ## activate ##
+alias cal3="cal -3"
 alias n="nvim"
 alias np="ncmpcpp"
-alias cal3="cal -3"
 
 ## git ##
 alias gc="git clone"
 alias lg="lazygit"
 
 ## file manipulation ##
-alias unlock="xattr -d com.apple.quarantine"
 alias hide="chflags hidden"
+alias lsblk="diskutil list"
 alias md="mkdir -p"
 alias ms="ln -S"
-alias lsblk="diskutil list"
+alias unlock="xattr -d com.apple.quarantine"
 alias xx="chmod +x"
 
 ## alias rempapping ##
 alias ..="z ../"
+alias cd="z"
+alias diff="diff -aBbdipTtw"
 alias ll="ls -1"
 alias ls="eza --icons=always -1a"
 alias lsd="ls -l | grep '^d'"
-alias cd="z"
-alias diff="diff -aBbdipTtw"
 alias rsync="rsync -aPvH --info=progress2"
 
 ## package manager ##
 alias bi="brew install"
-alias bu="brew uninstall"
 alias bl="brew list"
 alias bp="brew --prefix"
 alias br="brew services restart"
+alias bu="brew uninstall"
 alias buu="brew update && brew upgrade"
-alias dnf-i="sudo dnf install"
 
 ## scripts ##
 alias syncae="~/Documents/Projects/repositories/scripts/bash/sync/syncae.sh"
 
 ## config ##
-alias ezsh="n ~/.zshrc"
-alias envi="n ~/.config/nvim"
-alias encp="n ~/.config/ncmpcpp/ncmpcpp.conf"
-alias empd="n ~/.config/mpd/mpd.conf"
 alias egho="n ~/.config/ghostty/config"
+alias empd="n ~/.config/mpd/mpd.conf"
+alias encp="n ~/.config/ncmpcpp/ncmpcpp.conf"
+alias envi="n ~/.config/nvim"
 alias eytd="n ~/.config/yt-dlp/yt-dlp.conf"
-alias ehyp="n ~/.config/hypr/hyprland.conf"
-alias eway="n ~/.config/waybar/config.jsonc"
+alias ezsh="n ~/.zshrc"
 
 ## finding files ##
+alias fall-d="fdots -delete && fthumb -delete && ftmp -delete && fds -delete"
+alias fall="fdots && fthumb && ftmp && fds"
 alias fdots="find ~/.ext-storage/ -name '*._*'"
-alias fthumb="find ~/.ext-storage/ -name '*Thumbs.db*'"
-alias ftmp="find ~/.ext-storage/ -name '*.tmp*'"
 alias fds="find ~/.ext-storage/ -name '*.DS_Store*'"
 alias flog="find ~/.ext-storage/ -name '*.log*'"
-alias fall="fdots && fthumb && ftmp && fds"
-alias fall-d="fdots -delete && fthumb -delete && ftmp -delete && fds -delete"
+alias fthumb="find ~/.ext-storage/ -name '*Thumbs.db*'"
+alias ftmp="find ~/.ext-storage/ -name '*.tmp*'"
 
 ## directory navigation ##
 alias desk="cd ~/Desktop"
 alias docs="cd ~/Documents"
+alias dots="cd ~/.dotfiles"
+alias music="cd ~/Music/Library"
 alias notes="n ~/Documents/Notes"
 alias repo="cd ~/Documents/Projects/repositories && ll"
-alias music="cd ~/Music/Library"
-alias dots="cd ~/.dotfiles"
 
 ## some tree shortcuts to see only celrtain depths ##
 alias l1="tree --dirsfirst -ChFL 1"
