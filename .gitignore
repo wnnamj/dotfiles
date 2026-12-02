@@ -3,11 +3,9 @@
 .Trashes
 *.pid
 
-
 # folder view configuration files
 .DS_Store
 Desktop.ini
-
 
 # general
 *.log
@@ -16,30 +14,24 @@ Desktop.ini
 /karabiner/automatic_backups
 /karabiner/.config/karabiner/automatic_backups
 
-
 # mpd
 mpd/mpdstate
 mpd/mpd.db
-
 
 # mpv
 /mpv/.config/mpv/shaders
 mpv/.config/mpv/watch_later
 
-
 # ncmpcpp
 ncmpcpp/patterns.list
 
-
 # neovim
 nvim/lazy-lock.json
-
 
 # npm
 /npm/_cacache
 /npm/_logs
 npm/_update-notifier-last-checked
-
 
 # thumbnail cache files
 ._*
