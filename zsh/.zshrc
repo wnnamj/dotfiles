@@ -1,20 +1,20 @@
 # theme and plugin manager
-[[ -f ~/.dotfiles/zsh/env/zsh-manager.zsh ]] && source ~/.dotfiles/zsh/env/zsh-manager.zsh
+[[ -f ~/.dotfiles/zsh/includes/zsh-manager.zsh ]] && source ~/.dotfiles/zsh/includes/zsh-manager.zsh
 
 # plugins
-[[ -f ~/.dotfiles/zsh/env/plugins.zsh ]] && source ~/.dotfiles/zsh/env/plugins.zsh
+[[ -f ~/.dotfiles/zsh/includes/plugins.zsh ]] && source ~/.dotfiles/zsh/includes/plugins.zsh
 
 # keybinds
-[[ -f ~/.dotfiles/zsh/env/keybinds.zsh ]] && source ~/.dotfiles/zsh/env/keybinds.zsh
+[[ -f ~/.dotfiles/zsh/includes/keybinds.zsh ]] && source ~/.dotfiles/zsh/includes/keybinds.zsh
 
 # history and completion
-[[ -f ~/.dotfiles/zsh/env/hist-comp.zsh ]] && source ~/.dotfiles/zsh/env/hist-comp.zsh
+[[ -f ~/.dotfiles/zsh/includes/hist-comp.zsh ]] && source ~/.dotfiles/zsh/includes/hist-comp.zsh
 
 # aliases
-[[ -f ~/.dotfiles/zsh/env/aliases.zsh ]] && source ~/.dotfiles/zsh/env/aliases.zsh
+[[ -f ~/.dotfiles/zsh/includes/aliases.zsh ]] && source ~/.dotfiles/zsh/includes/aliases.zsh
 
 # shell integrations
-[[ -f ~/.dotfiles/zsh/env/shell-integrations.zsh ]] && source ~/.dotfiles/zsh/env/shell-integrations.zsh
+[[ -f ~/.dotfiles/zsh/includes/shell-integrations.zsh ]] && source ~/.dotfiles/zsh/includes/shell-integrations.zsh
 
 # functions
 # [[ -f ~/.dotfiles/zsh/functions/base64-decode.sh ]] && source ~/.dotfiles/zsh/functions/base64-decode.sh
