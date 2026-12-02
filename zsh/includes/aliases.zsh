@@ -1,6 +1,5 @@
 ## reload ##
 alias rz="source ~/.zshrc;clear"
-alias rway="pkill waybar && waybar &"
 alias rmpd="pkill mpd && mpd &"
 
 ## activate ##
@@ -21,7 +20,6 @@ alias lsblk="diskutil list"
 alias xx="chmod +x"
 
 ## alias rempapping ##
-alias ya="yazi"
 alias ..="z ../"
 alias ll="ls -1"
 alias ls="eza --icons=always -1a"
