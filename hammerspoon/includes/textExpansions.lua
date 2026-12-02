@@ -43,5 +43,13 @@ ht.keywords ={
     _p1 = "prores" .. os.date("-%y%m%d-%H%M-") .. "1080p",
     _p2 = "prores" .. os.date("-%y%m%d-%H%M-") .. "2160p",
 
+    -- after effects
+
+    _an = "▣ altNull-",
+    _bg = "◈ altSolid-bg",
+    _gc = "▣ globalControl",
+    _mt = "◑ matte-",
+    _sq = "sequence-",
+
 }
 ht:start()
