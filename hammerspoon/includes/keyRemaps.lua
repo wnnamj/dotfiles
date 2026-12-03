@@ -13,7 +13,7 @@ end
 
 -- vim keymaps
 
-remap({"ctrl"}, "h", pressFn("left"))
-remap({"ctrl"}, "j", pressFn("down"))
-remap({"ctrl"}, "k", pressFn("up"))
-remap({"ctrl"}, "l", pressFn("right"))
+remap({"ctrl", "alt"}, "h", pressFn("left"))
+remap({"ctrl", "alt"}, "j", pressFn("down"))
+remap({"ctrl", "alt"}, "k", pressFn("up"))
+remap({"ctrl", "alt"}, "l", pressFn("right"))
