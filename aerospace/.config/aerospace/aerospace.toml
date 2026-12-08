@@ -88,6 +88,9 @@ ctrl-cmd-shift-alt-3 = 'workspace 3'
 ctrl-cmd-shift-alt-4 = 'workspace 4'
 ctrl-cmd-shift-alt-5 = 'workspace 5'
 ctrl-cmd-shift-alt-6 = 'workspace 6'
+ctrl-cmd-shift-alt-7 = 'workspace 7'
+ctrl-cmd-shift-alt-8 = 'workspace 8'
+ctrl-cmd-shift-alt-9 = 'workspace 9'
 
 ctrl-cmd-shift-alt-keypad1 = 'workspace 1'
 ctrl-cmd-shift-alt-keypad2 = 'workspace 2'
@@ -95,6 +98,9 @@ ctrl-cmd-shift-alt-keypad3 = 'workspace 3'
 ctrl-cmd-shift-alt-keypad4 = 'workspace 4'
 ctrl-cmd-shift-alt-keypad5 = 'workspace 5'
 ctrl-cmd-shift-alt-keypad6 = 'workspace 6'
+ctrl-cmd-shift-alt-keypad7 = 'workspace 7'
+ctrl-cmd-shift-alt-keypad8 = 'workspace 8'
+ctrl-cmd-shift-alt-keypad9 = 'workspace 9'
 
 # move window to workspace
 
@@ -104,6 +110,9 @@ alt-3 = 'move-node-to-workspace 3'
 alt-4 = 'move-node-to-workspace 4'
 alt-5 = 'move-node-to-workspace 5'
 alt-6 = 'move-node-to-workspace 6'
+alt-7 = 'move-node-to-workspace 7'
+alt-8 = 'move-node-to-workspace 8'
+alt-9 = 'move-node-to-workspace 9'
 
 # window changes
 
