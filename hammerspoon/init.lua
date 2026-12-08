@@ -1,5 +1,5 @@
 local afterFx = require("includes/afterfx")
-local keyRemaps = require('includes/keyRemaps')
+-- local keyRemaps = require('includes/keyRemaps')
 local textExpansions = require('includes/textExpansions')
 
 hs = hs
