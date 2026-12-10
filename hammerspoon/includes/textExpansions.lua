@@ -22,34 +22,34 @@ ht.keywords ={
     -- date and time
 
     -- current date
-    _cd = function() return os.date("%y%m%d") end,      -- yymmdd
-    _Cd = function() return os.date("%Y%m%d") end,      -- yyyymmdd
-    _cD = function() return os.date("%Y-%m-%d") end,    -- yyyy-mm-dd
-    _CD = function() return os.date("%Y/%m/%d") end,    -- yyyy/mm/dd
+    ymd = function() return os.date("%y%m%d") end,      -- yymmdd
+    Ymd = function() return os.date("%Y%m%d") end,      -- yyyymmdd
+    yMd = function() return os.date("%Y-%m-%d") end,    -- yyyy-mm-dd
+    ymD = function() return os.date("%Y/%m/%d") end,    -- yyyy/mm/dd
 
     -- current time
-    _ct = function() return os.date("%H%M") end,        -- hhmm
-    _Ct = function() return os.date("%H:%M") end,       -- hh:mm
+    hhmm = function() return os.date("%H%M") end,        -- hhmm
+    HHMM = function() return os.date("%H:%M") end,       -- hh:mm
 
     -- file appends
 
     -- exports 
 
     -- h265
-    _h1 = "h265" .. os.date("-%y%m%d-%H%M-") .. "1080p",
-    _h2 = "h265" .. os.date("-%y%m%d-%H%M-") .. "2160p",
+    h2651 = "h265" .. os.date("-%y%m%d-%H%M-") .. "1080p",
+    h2652 = "h265" .. os.date("-%y%m%d-%H%M-") .. "2160p",
 
     -- prores
-    _p1 = "prores" .. os.date("-%y%m%d-%H%M-") .. "1080p",
-    _p2 = "prores" .. os.date("-%y%m%d-%H%M-") .. "2160p",
+    prpres1 = "prores" .. os.date("-%y%m%d-%H%M-") .. "1080p",
+    prpres2 = "prores" .. os.date("-%y%m%d-%H%M-") .. "2160p",
 
     -- after effects
 
-    _an = "▣ altNull-",
-    _bg = "◈ altSolid-bg",
-    _gc = "▣ globalControl",
-    _mt = "◑ matte-",
-    _sq = "sequence-",
+    aN = "▣ altNull-",
+    bG = "◈ altSolid-bg",
+    gC = "▣ globalControl",
+    mT = "◑ matte-",
+    sQ = "sequence-",
 
 }
 ht:start()
